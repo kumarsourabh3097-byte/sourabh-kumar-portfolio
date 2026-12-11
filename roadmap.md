@@ -4,3 +4,4 @@
 - [x] Assemble the complete homepage with page metadata and working navigation
 - [x] Verify content, interactions, responsive layouts and reduced-motion behavior
 - [x] Run focused tests and commit the finished portfolio
+- [x] Verify the portfolio in a fresh browser and identify the user's loading issue as a stale preview tab
