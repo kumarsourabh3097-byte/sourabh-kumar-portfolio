@@ -10,27 +10,41 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    setDark(document.documentElement.classList.contains("dark"));
+    const savedTheme = localStorage.getItem("theme");
+    const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    const initialDark = savedTheme ? savedTheme === "dark" : prefersDark;
+    setDark(initialDark);
+    document.documentElement.classList.toggle("dark", initialDark);
+
     const onScroll = () => setScrolled(window.scrollY > 10);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
-    const io = new IntersectionObserver(
+    const observer = new IntersectionObserver(
       (entries) => {
-        for (const e of entries) if (e.isIntersecting) setActive(e.target.id);
+        for (const entry of entries) if (entry.isIntersecting) setActive(entry.target.id);
       },
-      { rootMargin: "-45% 0px -50% 0px" },
+      { rootMargin: "-35% 0px -55% 0px" },
     );
-    for (const n of navItems) {
-      const el = document.getElementById(n.id);
-      if (el) io.observe(el);
+    for (const item of navItems) {
+      const element = document.getElementById(item.id);
+      if (element) observer.observe(element);
     }
     return () => {
       window.removeEventListener("scroll", onScroll);
-      io.disconnect();
+      observer.disconnect();
     };
   }, []);
 
-  const toggle = () => {
+  useEffect(() => {
+    if (!open) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, [open]);
+
+  const toggleTheme = () => {
     const next = !dark;
     setDark(next);
     document.documentElement.classList.toggle("dark", next);
@@ -38,38 +52,88 @@ export function Header() {
   };
 
   return (
-    <header className={cn("fixed inset-x-0 top-0 z-50 border-b transition-all duration-300", scrolled ? "border-border bg-background/85 backdrop-blur-md" : "border-transparent bg-transparent")}>
-      <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5" aria-label="Main">
-        <a href="#home" className="text-xl font-extrabold text-primary">Sourabh K</a>
-        <ul className="hidden items-center gap-1 lg:flex">
-          {navItems.map((n) => (
-            <li key={n.id}>
+    <header
+      className={cn(
+        "fixed inset-x-0 top-0 z-50 border-b transition-all duration-300",
+        scrolled || open
+          ? "border-border bg-background/90 shadow-card backdrop-blur-xl"
+          : "border-transparent bg-transparent",
+      )}
+    >
+      <nav
+        className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5"
+        aria-label="Main navigation"
+      >
+        <a
+          href="#home"
+          aria-label="Sourabh Kumar, back to home"
+          className="text-xl font-extrabold tracking-tight text-foreground"
+        >
+          Sourabh <span className="text-primary">Kumar</span>
+        </a>
+        <ul className="hidden items-center gap-0.5 lg:flex">
+          {navItems.map((item) => (
+            <li key={item.id}>
               <a
-                href={`#${n.id}`}
-                aria-current={active === n.id ? "true" : undefined}
-                className={cn("relative rounded-full px-3 py-2 text-sm font-semibold transition-colors", active === n.id ? "text-primary" : "text-foreground hover:text-primary")}
+                href={`#${item.id}`}
+                aria-current={active === item.id ? "location" : undefined}
+                className={cn(
+                  "relative rounded-full px-3 py-2 text-sm font-bold transition-colors",
+                  active === item.id ? "text-primary" : "text-foreground hover:text-primary",
+                )}
               >
-                {n.label}
-                <span className={cn("absolute inset-x-3 -bottom-0.5 h-0.5 origin-left rounded bg-primary transition-transform duration-300", active === n.id ? "scale-x-100" : "scale-x-0")} />
+                {item.label}
+                <span
+                  className={cn(
+                    "absolute inset-x-3 -bottom-0.5 h-0.5 origin-left rounded-full bg-primary transition-transform duration-300",
+                    active === item.id ? "scale-x-100" : "scale-x-0",
+                  )}
+                />
               </a>
             </li>
           ))}
         </ul>
         <div className="flex items-center gap-2">
-          <button onClick={toggle} aria-label={dark ? "Switch to light mode" : "Switch to dark mode"} className="grid h-10 w-10 place-items-center rounded-full border border-primary text-primary transition-transform hover:rotate-12 hover:scale-105">
+          <button
+            type="button"
+            onClick={toggleTheme}
+            aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
+            aria-pressed={dark}
+            className="grid h-10 w-10 place-items-center rounded-full border border-primary/50 text-primary transition-all hover:rotate-12 hover:scale-105 hover:bg-accent"
+          >
             {dark ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
           </button>
-          <button onClick={() => setOpen(!open)} aria-label="Open menu" aria-expanded={open} className="grid h-10 w-10 place-items-center rounded-full border border-border text-foreground lg:hidden">
+          <button
+            type="button"
+            onClick={() => setOpen(!open)}
+            aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
+            aria-controls="mobile-navigation"
+            className="grid h-10 w-10 place-items-center rounded-full border border-border text-foreground transition-colors hover:bg-accent lg:hidden"
+          >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
       </nav>
       {open && (
-        <ul className="animate-rise border-t border-border bg-background px-5 py-3 lg:hidden">
-          {navItems.map((n) => (
-            <li key={n.id}>
-              <a href={`#${n.id}`} onClick={() => setOpen(false)} className={cn("block rounded-xl px-3 py-2.5 font-semibold", active === n.id ? "bg-accent text-accent-foreground" : "text-foreground")}>
-                {n.label}
+        <ul
+          id="mobile-navigation"
+          className="animate-rise max-h-[calc(100vh-4rem)] overflow-y-auto border-t border-border bg-background px-5 py-3 lg:hidden"
+        >
+          {navItems.map((item) => (
+            <li key={item.id}>
+              <a
+                href={`#${item.id}`}
+                onClick={() => setOpen(false)}
+                aria-current={active === item.id ? "location" : undefined}
+                className={cn(
+                  "block rounded-xl px-4 py-3 font-bold transition-colors",
+                  active === item.id
+                    ? "bg-accent text-accent-foreground"
+                    : "text-foreground hover:bg-secondary",
+                )}
+              >
+                {item.label}
               </a>
             </li>
           ))}
