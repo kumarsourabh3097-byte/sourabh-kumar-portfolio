@@ -10,7 +10,7 @@ export const profile = {
   phone: "+91-7091266522",
   phoneHref: "tel:+917091266522",
   linkedin: "https://www.linkedin.com/in/sourabh-kumar-58a473418",
-   tags: ["Operations", "Supply Chain", "Business Management", "Analytics"],
+  tags: ["Operations", "Supply Chain", "Business Management", "Analytics"],
 };
 
 export const bio = [
@@ -41,7 +41,7 @@ export const education = [
     degree: "Master of Business Administration",
     short: "MBA",
     school: "Lovely Professional University",
-    place: "Phagwara, Punjab",
+    place: "Mittal School of Business · Phagwara, Punjab",
     period: "2026 – Ongoing",
     current: true,
   },
@@ -50,6 +50,7 @@ export const education = [
     short: "B.Com",
     school: "Gossner College, Ranchi University",
     place: "Ranchi, Jharkhand",
+    percentage: "74%",
     period: "2016 – 2019",
     current: false,
   },
@@ -58,6 +59,7 @@ export const education = [
     short: "XII",
     school: "DAV Public School",
     place: "Jamshedpur, Jharkhand",
+    percentage: "60%",
     period: "2014 – 2016",
     current: false,
   },
@@ -145,7 +147,7 @@ export const eyCerts = [
     items: [
       "Agentic AI",
       "AI Literacy Essentials",
-      "AI Powered Cybersecurity",
+      "AI-Powered Cybersecurity",
       "Responsible AI & Ethics",
     ],
   },
@@ -170,48 +172,10 @@ export const eyCerts = [
 ];
 
 export const skills = [
-  {
-    key: "tools",
-    title: "Tools / Platforms",
-    note: "From my CV",
-    items: [
-      "MS Excel",
-      "Canva",
-      "MS PowerPoint",
-      "Power BI",
-      "AI Tools",
-      "Google Sheets",
-      "Tableau",
-    ],
-  },
-  {
-    key: "power",
-    title: "Power Skills",
-    note: "From my CV",
-    items: [
-      "Analytical Thinking",
-      "Adaptability & Learning Agility",
-      "Leadership & Team Management",
-    ],
-  },
-  {
-    key: "primary",
-    title: "Primary Interests",
-    note: "Areas I'm building towards",
-    items: [
-      "Operations Management",
-      "Supply Chain Management",
-      "Logistics Coordination",
-      "Process Management",
-      "Operational Efficiency",
-    ],
-  },
-  {
-    key: "secondary",
-    title: "Secondary Interests",
-    note: "Complementary areas",
-    items: ["Marketing", "Consumer Behaviour", "Customer Understanding"],
-  },
+  { key: "operations", title: "Operations", note: "Practical experience & learning", items: ["Order Management", "Process Coordination", "Operational Execution", "Logistics Coordination", "Financial Operations"] },
+  { key: "marketing", title: "Marketing & Business", note: "Complementary business knowledge", items: ["Digital Marketing", "Consumer Behaviour", "Customer Engagement", "Sales & Product Promotion", "Business Research"] },
+  { key: "tools", title: "Analytical & Technical Tools", note: "Tools I use", items: ["Microsoft Excel", "Power BI", "Tableau", "Google Sheets", "Microsoft PowerPoint", "Canva", "AI Tools"] },
+  { key: "strengths", title: "Professional Strengths", note: "How I work", items: ["Analytical Thinking", "Adaptability & Learning Agility", "Leadership", "Team Management"] },
 ] as const;
 
 export const career = {
@@ -231,8 +195,7 @@ export const navItems = [
   { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
-  { id: "achievements", label: "Achievements" },
   { id: "skills", label: "Skills" },
-  { id: "career", label: "Career" },
+  { id: "achievements", label: "Achievements" },
   { id: "contact", label: "Contact" },
 ];
