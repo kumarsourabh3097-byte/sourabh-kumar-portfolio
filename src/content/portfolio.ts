@@ -1,20 +1,21 @@
 // All personal content comes from Sourabh Kumar's CV and Personal Career Development Plan.
 export const profile = {
   name: "Sourabh Kumar",
+  primaryDirection: "Operations & Supply Chain Management",
   headline: "MBA Candidate | Operations & Supply Chain Management",
   secondary: "Marketing & Consumer Behaviour",
   intro:
-    "Building an understanding of business operations, process management and supply chain efficiency through professional experience and management education.",
+    "Building a career in Operations and Supply Chain Management, grounded in practical experience in order processing, logistics coordination and financial operations, and strengthened through MBA education.",
   email: "kumarsourabh3097@gmail.com",
   phone: "+91-7091266522",
   phoneHref: "tel:+917091266522",
   linkedin: "https://www.linkedin.com/in/sourabh-kumar-58a473418",
-  tags: ["Operations", "Supply Chain", "Business Management", "Analytics", "Marketing"],
+   tags: ["Operations", "Supply Chain", "Business Management", "Analytics"],
 };
 
 export const bio = [
-  "I am an MBA candidate at Lovely Professional University with a Bachelor's degree in Commerce and professional experience in business operations. Having worked in order processing, financial operations, logistics coordination and day-to-day business activities, I have developed an interest in understanding how organisations manage processes, resources and operational efficiency.",
-  "I aspire to build my career in Operations and Supply Chain Management, strengthening my capabilities in process improvement, analytical problem-solving and business execution. I also maintain an interest in Marketing and understanding consumer behaviour as complementary aspects of business management.",
+  "I am an MBA candidate at Lovely Professional University with a Bachelor's degree in Commerce, building my career in Operations and Supply Chain Management. My professional experience in order processing, logistics coordination and financial operations has shaped my understanding of how organisations manage processes, resources and day-to-day execution.",
+  "Through management education, I am strengthening my capabilities in process improvement, analytical problem-solving and operational efficiency. Marketing and Consumer Behaviour are secondary, complementary interests: my sales activation project and academic learning help me understand customer needs alongside the operational processes that serve them.",
 ];
 
 export const strengths = [

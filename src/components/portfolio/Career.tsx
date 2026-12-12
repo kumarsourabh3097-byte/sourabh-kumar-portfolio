@@ -8,7 +8,7 @@ import {
   Store,
   Target,
 } from "lucide-react";
-import { career } from "@/content/portfolio";
+import { career, profile } from "@/content/portfolio";
 import { Card, Chip, Reveal, SectionTitle } from "./primitives";
 
 const industryIcons = [ShoppingCart, PackageSearch, Store];
@@ -37,8 +37,8 @@ export function Career() {
               Career <span className="text-primary">Direction</span>
             </h2>
             <p className="mx-auto mt-3 max-w-xl text-background/70">
-              Building towards a career where process thinking, coordination and business execution
-              create value.
+              Pursuing Operations and Supply Chain Management, grounded in practical order processing,
+              logistics coordination and financial operations experience.
             </p>
           </div>
         </Reveal>
@@ -58,9 +58,7 @@ export function Career() {
                   Primary direction
                 </p>
                 <h3 className="mt-2 text-3xl font-extrabold leading-tight text-foreground">
-                  Operations &amp;
-                  <br />
-                  Supply Chain Management
+                  {profile.primaryDirection}
                 </h3>
                 <p className="mt-3 max-w-lg text-body">
                   Roles where I can grow in process improvement, operational coordination and
@@ -87,17 +85,20 @@ export function Career() {
                 <Megaphone className="h-7 w-7" />
               </span>
               <p className="mt-5 text-xs font-extrabold uppercase tracking-[0.18em] text-primary">
-                Secondary interest
+                Complementary business interests
               </p>
               <h3 className="mt-2 text-2xl font-extrabold text-foreground">
-                Marketing &amp;
-                <br />
-                Consumer Behaviour
+                {profile.secondary}
               </h3>
               <p className="mt-3 text-body">
-                A complementary interest in how organisations understand and engage customers.
+                My sales activation project and academic learning in marketing help me understand
+                customer preferences alongside business operations. These are secondary interests,
+                supporting my operations-focused career direction.
               </p>
-              <div className="mt-6 flex flex-wrap gap-2">
+              <p className="mt-5 text-sm font-semibold text-muted-foreground">
+                Related areas of interest, not my primary career targets
+              </p>
+              <div className="mt-3 flex flex-wrap gap-2">
                 {career.secondaryRoles.map((role) => (
                   <Chip key={role}>{role}</Chip>
                 ))}

@@ -5,3 +5,5 @@
 - [x] Verify content, interactions, responsive layouts and reduced-motion behavior
 - [x] Run focused tests and commit the finished portfolio
 - [x] Verify the portfolio in a fresh browser and identify the user's loading issue as a stale preview tab
+
+- [x] Reinforce operations-first positioning across the homepage, introduction, About and Career Direction, and verify it

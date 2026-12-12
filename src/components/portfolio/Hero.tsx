@@ -1,10 +1,10 @@
-import { ArrowRight, BarChart3, Boxes, Briefcase, Download, Megaphone, Truck } from "lucide-react";
+import { ArrowRight, BarChart3, Boxes, Briefcase, Download, Truck } from "lucide-react";
 import photo from "@/assets/sourabh-kumar.png.asset.json";
 import resume from "@/assets/resume.pdf.asset.json";
 import { profile } from "@/content/portfolio";
 import { DashedCurve } from "./primitives";
 
-const tagIcons = [Boxes, Truck, Briefcase, BarChart3, Megaphone];
+const tagIcons = [Boxes, Truck, Briefcase, BarChart3];
 
 export function Hero() {
   return (
@@ -33,10 +33,12 @@ export function Hero() {
             Sourabh <span className="text-primary">Kumar</span>
           </h1>
           <p className="mt-4 text-xl font-bold text-foreground sm:text-2xl">
-            MBA Candidate <span className="text-primary">|</span> Operations &amp; Supply Chain
-            Management
+            MBA Candidate <span className="text-primary">|</span> {profile.primaryDirection}
           </p>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-body">{profile.intro}</p>
+          <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground">
+            Complementary interests: {profile.secondary}.
+          </p>
           <ul className="mt-6 flex flex-wrap gap-2">
             {profile.tags.map((t, i) => {
               const Icon = tagIcons[i] ?? Boxes;

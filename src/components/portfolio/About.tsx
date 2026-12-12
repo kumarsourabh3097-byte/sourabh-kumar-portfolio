@@ -1,5 +1,5 @@
 import { Compass, GraduationCap, Hourglass, Search, ShieldCheck, Sparkles } from "lucide-react";
-import { bio, education, strengths, values } from "@/content/portfolio";
+import { bio, education, profile, strengths, values } from "@/content/portfolio";
 import { Card, Reveal } from "./primitives";
 
 const strengthIcons = [Compass, Search, Hourglass, ShieldCheck];
@@ -24,10 +24,10 @@ export function About() {
             ))}
             <div className="mt-5 flex flex-wrap gap-2 text-sm font-semibold">
               <span className="rounded-full bg-primary px-3 py-1 text-primary-foreground">
-                Primary · Operations &amp; Supply Chain
+                Primary · {profile.primaryDirection}
               </span>
               <span className="rounded-full bg-secondary px-3 py-1 text-secondary-foreground">
-                Secondary · Marketing &amp; Consumer Behaviour
+                Complementary · {profile.secondary}
               </span>
             </div>
             <h3 className="mt-8 text-lg font-bold text-foreground">Core strengths</h3>
