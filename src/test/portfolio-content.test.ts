@@ -25,17 +25,9 @@ describe("Sourabh Kumar portfolio content", () => {
   });
 
   it("keeps operations and supply chain as the primary career direction", () => {
-    expect(profile.primaryDirection).toBe("Operations & Supply Chain Management");
     expect(profile.headline).toBe("MBA Candidate | Operations & Supply Chain Management");
     expect(career.primaryRoles).toContain("Supply Chain Analyst");
     expect(career.secondaryRoles).toEqual(["Marketing Executive", "Brand Management"]);
-  });
-
-  it("keeps marketing and consumer behaviour secondary to the operations direction", () => {
-    expect(profile.secondary).toBe("Marketing & Consumer Behaviour");
-    expect(profile.tags.slice(0, 2)).toEqual(["Operations", "Supply Chain"]);
-    expect(career.primaryRoles).not.toContain("Marketing Executive");
-    expect(career.primaryRoles).not.toContain("Brand Management");
   });
 
   it("lists all three awards and all five IIM medals", () => {

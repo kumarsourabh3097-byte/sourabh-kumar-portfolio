@@ -1,8 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { About } from "@/components/portfolio/About";
 import { Achievements } from "@/components/portfolio/Achievements";
-import { Education } from "@/components/portfolio/Education";
-import { Certifications } from "@/components/portfolio/Certifications";
 import { Career } from "@/components/portfolio/Career";
 import { Contact } from "@/components/portfolio/Contact";
 import { Experience } from "@/components/portfolio/Experience";
@@ -47,12 +45,10 @@ function PortfolioPage() {
       <main id="main-content">
         <Hero />
         <About />
-        <Education />
         <Experience />
         <Projects />
-        <Skills />
-        <Certifications />
         <Achievements />
+        <Skills />
         <Career />
         <Contact />
       </main>

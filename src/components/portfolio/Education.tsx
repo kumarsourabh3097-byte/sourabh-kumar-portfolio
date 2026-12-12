@@ -1,5 +1,0 @@
-import { education } from "@/content/portfolio";
-import { Reveal } from "./primitives";
-export function Education() {
- return <section id="education" className="section-space"><div className="portfolio-width grid gap-12 md:grid-cols-[0.8fr_1.2fr]"><Reveal><p className="eyebrow">02 / Education</p><h2 className="editorial-title mt-5 text-5xl">A foundation<br />for what’s next.</h2></Reveal><ol className="border-l border-border pl-7">{education.map((item,i)=><li key={item.degree} className="relative pb-10 last:pb-0"><span aria-hidden className={`absolute -left-[2.05rem] top-1 size-2.5 rounded-full ${item.current?'bg-primary':'bg-accent'}`} /><Reveal delay={i*80}><p className="eyebrow">{item.period}{item.current?' · Currently pursuing':''}</p><h3 className="mt-3 text-2xl font-semibold">{item.degree}</h3><p className="mt-2 text-base text-primary">{item.school}</p><p className="mt-1 text-sm text-muted-foreground">{item.place}</p>{item.percentage && <p className="mt-3 text-sm font-medium text-primary">Percentage · {item.percentage}</p>}</Reveal></li>)}</ol></div></section>;
-}

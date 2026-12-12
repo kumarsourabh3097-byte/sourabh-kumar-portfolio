@@ -16,12 +16,12 @@ export function Skills() {
   };
 
   return (
-    <section id="skills" className="section-space">
-      <div className="portfolio-width">
+    <section id="skills" className="relative py-20 md:py-28">
+      <div className="mx-auto max-w-6xl px-5">
         <Reveal>
           <SectionTitle
             first="Skills &"
-            accent="Tools"
+            accent="Expertise"
             sub="Tools I use, strengths I bring and functional areas I am building towards."
           />
         </Reveal>
@@ -34,7 +34,7 @@ export function Skills() {
               <Reveal key={group.key} delay={index * 70}>
                 <article
                   className={cn(
-                    "overflow-hidden rounded-sm border bg-card shadow-card transition-all duration-300",
+                    "overflow-hidden rounded-3xl border bg-card shadow-card transition-all duration-300",
                     expanded ? "border-primary/35" : "border-border hover:border-primary/30",
                   )}
                 >
@@ -47,7 +47,7 @@ export function Skills() {
                   >
                     <span
                       className={cn(
-                        "grid h-12 w-12 shrink-0 place-items-center rounded-sm transition-colors",
+                        "grid h-12 w-12 shrink-0 place-items-center rounded-2xl transition-colors",
                         expanded
                           ? "bg-primary text-primary-foreground"
                           : "bg-accent text-accent-foreground",
@@ -75,7 +75,7 @@ export function Skills() {
                       {group.items.map((item) => (
                         <span
                           key={item}
-                          className="rounded-sm border border-border bg-secondary px-3.5 py-2 text-sm font-semibold text-foreground transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:bg-accent"
+                          className="rounded-full border border-border bg-secondary px-3.5 py-2 text-sm font-semibold text-foreground transition-all hover:-translate-y-0.5 hover:border-primary/40 hover:bg-accent"
                         >
                           {item}
                         </span>

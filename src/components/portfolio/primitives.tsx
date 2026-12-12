@@ -48,11 +48,11 @@ export function SectionTitle({
   sub?: string;
 }) {
   return (
-    <div className="mb-12 max-w-3xl">
-      <h2 className="editorial-title text-4xl text-foreground sm:text-5xl md:text-6xl">
+    <div className="mb-10 text-center">
+      <h2 className="text-3xl font-extrabold tracking-tight text-foreground sm:text-4xl md:text-5xl">
         {first} <span className="text-primary">{accent}</span>
       </h2>
-      {sub && <p className="mt-4 max-w-2xl leading-relaxed text-body">{sub}</p>}
+      {sub && <p className="mx-auto mt-3 max-w-xl text-body">{sub}</p>}
     </div>
   );
 }
@@ -61,7 +61,7 @@ export function Card({ children, className }: { children: ReactNode; className?:
   return (
     <div
       className={cn(
-        "rounded-sm border border-border bg-card p-6 shadow-card transition-all duration-300 sm:p-8",
+        "rounded-3xl border border-border bg-card p-6 shadow-card transition-all duration-300 sm:p-8",
         className,
       )}
     >

@@ -1,21 +1,20 @@
 // All personal content comes from Sourabh Kumar's CV and Personal Career Development Plan.
 export const profile = {
   name: "Sourabh Kumar",
-  primaryDirection: "Operations & Supply Chain Management",
   headline: "MBA Candidate | Operations & Supply Chain Management",
   secondary: "Marketing & Consumer Behaviour",
   intro:
-    "Building a career in Operations and Supply Chain Management, grounded in practical experience in order processing, logistics coordination and financial operations, and strengthened through MBA education.",
+    "Building an understanding of business operations, process management and supply chain efficiency through professional experience and management education.",
   email: "kumarsourabh3097@gmail.com",
   phone: "+91-7091266522",
   phoneHref: "tel:+917091266522",
   linkedin: "https://www.linkedin.com/in/sourabh-kumar-58a473418",
-  tags: ["Operations", "Supply Chain", "Business Management", "Analytics"],
+  tags: ["Operations", "Supply Chain", "Business Management", "Analytics", "Marketing"],
 };
 
 export const bio = [
-  "I am an MBA candidate at Lovely Professional University with a Bachelor's degree in Commerce, building my career in Operations and Supply Chain Management. My professional experience in order processing, logistics coordination and financial operations has shaped my understanding of how organisations manage processes, resources and day-to-day execution.",
-  "Through management education, I am strengthening my capabilities in process improvement, analytical problem-solving and operational efficiency. Marketing and Consumer Behaviour are secondary, complementary interests: my sales activation project and academic learning help me understand customer needs alongside the operational processes that serve them.",
+  "I am an MBA candidate at Lovely Professional University with a Bachelor's degree in Commerce and professional experience in business operations. Having worked in order processing, financial operations, logistics coordination and day-to-day business activities, I have developed an interest in understanding how organisations manage processes, resources and operational efficiency.",
+  "I aspire to build my career in Operations and Supply Chain Management, strengthening my capabilities in process improvement, analytical problem-solving and business execution. I also maintain an interest in Marketing and understanding consumer behaviour as complementary aspects of business management.",
 ];
 
 export const strengths = [
@@ -41,7 +40,7 @@ export const education = [
     degree: "Master of Business Administration",
     short: "MBA",
     school: "Lovely Professional University",
-    place: "Mittal School of Business · Phagwara, Punjab",
+    place: "Phagwara, Punjab",
     period: "2026 – Ongoing",
     current: true,
   },
@@ -50,7 +49,6 @@ export const education = [
     short: "B.Com",
     school: "Gossner College, Ranchi University",
     place: "Ranchi, Jharkhand",
-    percentage: "74%",
     period: "2016 – 2019",
     current: false,
   },
@@ -59,7 +57,6 @@ export const education = [
     short: "XII",
     school: "DAV Public School",
     place: "Jamshedpur, Jharkhand",
-    percentage: "60%",
     period: "2014 – 2016",
     current: false,
   },
@@ -147,7 +144,7 @@ export const eyCerts = [
     items: [
       "Agentic AI",
       "AI Literacy Essentials",
-      "AI-Powered Cybersecurity",
+      "AI Powered Cybersecurity",
       "Responsible AI & Ethics",
     ],
   },
@@ -172,10 +169,48 @@ export const eyCerts = [
 ];
 
 export const skills = [
-  { key: "operations", title: "Operations", note: "Practical experience & learning", items: ["Order Management", "Process Coordination", "Operational Execution", "Logistics Coordination", "Financial Operations"] },
-  { key: "marketing", title: "Marketing & Business", note: "Complementary business knowledge", items: ["Digital Marketing", "Consumer Behaviour", "Customer Engagement", "Sales & Product Promotion", "Business Research"] },
-  { key: "tools", title: "Analytical & Technical Tools", note: "Tools I use", items: ["Microsoft Excel", "Power BI", "Tableau", "Google Sheets", "Microsoft PowerPoint", "Canva", "AI Tools"] },
-  { key: "strengths", title: "Professional Strengths", note: "How I work", items: ["Analytical Thinking", "Adaptability & Learning Agility", "Leadership", "Team Management"] },
+  {
+    key: "tools",
+    title: "Tools / Platforms",
+    note: "From my CV",
+    items: [
+      "MS Excel",
+      "Canva",
+      "MS PowerPoint",
+      "Power BI",
+      "AI Tools",
+      "Google Sheets",
+      "Tableau",
+    ],
+  },
+  {
+    key: "power",
+    title: "Power Skills",
+    note: "From my CV",
+    items: [
+      "Analytical Thinking",
+      "Adaptability & Learning Agility",
+      "Leadership & Team Management",
+    ],
+  },
+  {
+    key: "primary",
+    title: "Primary Interests",
+    note: "Areas I'm building towards",
+    items: [
+      "Operations Management",
+      "Supply Chain Management",
+      "Logistics Coordination",
+      "Process Management",
+      "Operational Efficiency",
+    ],
+  },
+  {
+    key: "secondary",
+    title: "Secondary Interests",
+    note: "Complementary areas",
+    items: ["Marketing", "Consumer Behaviour", "Customer Understanding"],
+  },
 ] as const;
 
 export const career = {
@@ -195,7 +230,8 @@ export const navItems = [
   { id: "about", label: "About" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
-  { id: "skills", label: "Skills" },
   { id: "achievements", label: "Achievements" },
+  { id: "skills", label: "Skills" },
+  { id: "career", label: "Career" },
   { id: "contact", label: "Contact" },
 ];

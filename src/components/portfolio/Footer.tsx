@@ -10,7 +10,7 @@ export function Footer() {
             Sourabh <span className="text-primary">Kumar</span>
           </a>
           <p className="mt-1 text-sm text-muted-foreground">
-            Sourabh Kumar © 2026
+            Operations · Supply Chain · Continuous Learning
           </p>
         </div>
         <div className="flex items-center gap-2">
