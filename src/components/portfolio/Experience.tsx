@@ -2,6 +2,8 @@ import { useState } from "react";
 import { Building2, Calculator, Calendar, MapPin, Settings2, Truck } from "lucide-react";
 import { experience } from "@/content/portfolio";
 import { cn } from "@/lib/utils";
+import { Button } from "@/components/ui/button";
+import { AnimatedNumber } from "./AnimatedNumber";
 import { Card, Reveal, SectionTitle } from "./primitives";
 
 const icons = { ops: Settings2, logistics: Truck, finance: Calculator } as const;
@@ -45,24 +47,30 @@ export function Experience() {
             <div className="grid grid-cols-2 gap-px bg-border md:grid-cols-4">
               {experience.highlights.map((h) => (
                 <div key={h.label} className="bg-card p-5 text-center">
-                  <p className="text-3xl font-extrabold text-primary">{h.value}</p>
+                  <p className="text-3xl font-extrabold text-primary">
+                    {h.value.includes("–") ? <><AnimatedNumber value={Number(h.value.split("–")[0])} />–<AnimatedNumber value={Number(h.value.split("–")[1])} /></> : <AnimatedNumber value={100} suffix="+" />}
+                  </p>
                   <p className="text-sm font-medium text-muted-foreground">{h.label}</p>
                 </div>
               ))}
             </div>
             <div className="p-6 sm:p-8">
+              <ol aria-label="Order processing workflow" className="mb-7 grid grid-cols-2 gap-3 border-b border-dashed border-border pb-6 sm:grid-cols-4">
+                {["Order entry", "Record updates", "Shipment coordination", "Delivery follow-up"].map((step, index) => <li key={step} className="flex items-center gap-2 text-sm font-semibold text-body"><span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-accent text-primary">{index + 1}</span>{step}</li>)}
+              </ol>
               <div role="tablist" aria-label="Experience areas" className="flex flex-wrap gap-2">
                 {experience.groups.map((g) => {
                   const Icon = icons[g.key];
                   const on = g.key === tab;
                   return (
-                    <button
+                    <Button
+                      variant="ghost"
                       key={g.key}
                       role="tab"
                       aria-selected={on}
                       onClick={() => setTab(g.key)}
                       className={cn(
-                        "inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-bold transition-all",
+                        "inline-flex h-auto items-center gap-2 whitespace-normal rounded-full px-4 py-2 text-sm font-bold transition-all",
                         on
                           ? "bg-primary text-primary-foreground shadow-lift"
                           : "bg-secondary text-foreground hover:bg-accent",
@@ -70,7 +78,7 @@ export function Experience() {
                     >
                       <Icon className="h-4 w-4" />
                       {g.title}
-                    </button>
+                    </Button>
                   );
                 })}
               </div>

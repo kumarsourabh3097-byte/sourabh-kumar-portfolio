@@ -102,6 +102,10 @@
   --border: oklch(0.91 0.02 75);
   --input: oklch(0.91 0.02 75);
   --ring: oklch(0.69 0.17 46);
+  --chart-1: oklch(0.54 0.12 250);
+  --chart-2: oklch(0.65 0.16 46);
+  --chart-3: oklch(0.54 0.12 155);
+  --chart-4: oklch(0.55 0.15 335);
   --shadow-card: 0 10px 30px -14px color-mix(in oklab, var(--foreground) 22%, transparent);
   --shadow-lift: 0 22px 44px -18px color-mix(in oklab, var(--primary) 40%, transparent);
 }
@@ -129,6 +133,10 @@
   --border: oklch(1 0 0 / 10%);
   --input: oklch(1 0 0 / 15%);
   --ring: oklch(0.72 0.16 48);
+  --chart-1: oklch(0.76 0.10 250);
+  --chart-2: oklch(0.76 0.15 55);
+  --chart-3: oklch(0.77 0.12 155);
+  --chart-4: oklch(0.77 0.12 335);
   --shadow-card: 0 10px 30px -14px oklch(0 0 0 / 60%);
   --shadow-lift: 0 22px 44px -18px color-mix(in oklab, var(--primary) 45%, transparent);
 }

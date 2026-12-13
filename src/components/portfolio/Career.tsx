@@ -1,12 +1,10 @@
 import {
-  ArrowUpRight,
   Boxes,
   Building2,
   Megaphone,
   PackageSearch,
   ShoppingCart,
   Store,
-  Target,
 } from "lucide-react";
 import { career } from "@/content/portfolio";
 import { Card, Chip, Reveal, SectionTitle } from "./primitives";
@@ -54,9 +52,7 @@ export function Career() {
                 <span className="grid h-14 w-14 place-items-center rounded-2xl bg-primary text-primary-foreground shadow-lift">
                   <Boxes className="h-7 w-7" />
                 </span>
-                <p className="mt-5 text-xs font-extrabold uppercase tracking-[0.18em] text-primary">
-                  Primary direction
-                </p>
+                <p className="mt-5 text-xs font-extrabold uppercase tracking-[0.18em] text-primary">Professional focus</p>
                 <h3 className="mt-2 text-3xl font-extrabold leading-tight text-foreground">
                   Operations &amp;
                   <br />
@@ -67,12 +63,12 @@ export function Career() {
                   analytical problem-solving.
                 </p>
                 <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-                  {career.primaryRoles.map((role) => (
+                  {career.contributions.map((role) => (
                     <li
                       key={role}
                       className="flex items-center gap-2 rounded-xl bg-secondary px-4 py-3 text-sm font-bold text-foreground"
                     >
-                      <Target className="h-4 w-4 shrink-0 text-primary" />
+                      <Boxes className="h-4 w-4 shrink-0 text-primary" />
                       {role}
                     </li>
                   ))}
@@ -87,18 +83,16 @@ export function Career() {
                 <Megaphone className="h-7 w-7" />
               </span>
               <p className="mt-5 text-xs font-extrabold uppercase tracking-[0.18em] text-primary">
-                Secondary interest
+                Business perspective
               </p>
               <h3 className="mt-2 text-2xl font-extrabold text-foreground">
-                Marketing &amp;
-                <br />
-                Consumer Behaviour
+                Understanding the whole business
               </h3>
               <p className="mt-3 text-body">
-                A complementary interest in how organisations understand and engage customers.
+                My Commerce background, business operations experience and MBA projects connect process coordination with financial analysis and customer understanding.
               </p>
               <div className="mt-6 flex flex-wrap gap-2">
-                {career.secondaryRoles.map((role) => (
+                {["Marketing", "Consumer Behaviour", "Business Analytics"].map((role) => (
                   <Chip key={role}>{role}</Chip>
                 ))}
               </div>
@@ -107,7 +101,7 @@ export function Career() {
         </div>
 
         <Reveal delay={140}>
-          <div className="mt-6 grid gap-6 rounded-3xl border border-background/10 bg-background/5 p-6 sm:p-8 lg:grid-cols-[1.2fr_1fr]">
+          <div className="mt-6 rounded-3xl border border-background/10 bg-background/5 p-6 sm:p-8">
             <div>
               <div className="flex items-center gap-2">
                 <Building2 className="h-5 w-5 text-primary" />
@@ -124,25 +118,6 @@ export function Career() {
                   );
                 })}
               </div>
-            </div>
-            <div className="lg:border-l lg:border-background/10 lg:pl-8">
-              <div className="flex items-center gap-2">
-                <ArrowUpRight className="h-5 w-5 text-primary" />
-                <h3 className="text-lg font-extrabold">Organisations of interest</h3>
-              </div>
-              <div className="mt-5 flex flex-wrap gap-2">
-                {career.organisations.map((organisation) => (
-                  <span
-                    key={organisation}
-                    className="rounded-full border border-background/15 px-4 py-2 text-sm font-bold"
-                  >
-                    {organisation}
-                  </span>
-                ))}
-              </div>
-              <p className="mt-5 text-sm leading-relaxed text-background/60">
-                Aspirational employers and sectors, not previous work associations.
-              </p>
             </div>
           </div>
         </Reveal>

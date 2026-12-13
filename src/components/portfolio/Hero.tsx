@@ -33,9 +33,9 @@ export function Hero() {
             Sourabh <span className="text-primary">Kumar</span>
           </h1>
           <p className="mt-4 text-xl font-bold text-foreground sm:text-2xl">
-            MBA Candidate <span className="text-primary">|</span> Operations &amp; Supply Chain
-            Management
+            Building Business Understanding Through Operations, Analytics &amp; Execution.
           </p>
+          <p className="mt-3 font-semibold text-primary">MBA Candidate · Operations &amp; Supply Chain Management</p>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-body">{profile.intro}</p>
           <ul className="mt-6 flex flex-wrap gap-2">
             {profile.tags.map((t, i) => {

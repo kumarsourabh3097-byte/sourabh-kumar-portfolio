@@ -7,6 +7,7 @@ import {
   eyCerts,
   iimMedals,
   profile,
+  skills,
 } from "@/content/portfolio";
 
 describe("Sourabh Kumar portfolio content", () => {
@@ -26,8 +27,8 @@ describe("Sourabh Kumar portfolio content", () => {
 
   it("keeps operations and supply chain as the primary career direction", () => {
     expect(profile.headline).toBe("MBA Candidate | Operations & Supply Chain Management");
-    expect(career.primaryRoles).toContain("Supply Chain Analyst");
-    expect(career.secondaryRoles).toEqual(["Marketing Executive", "Brand Management"]);
+    expect(career.contributions).toContain("Supply Chain Coordination");
+    expect(career).not.toHaveProperty("organisations");
   });
 
   it("lists all three awards and all five IIM medals", () => {
@@ -41,5 +42,16 @@ describe("Sourabh Kumar portfolio content", () => {
 
   it("lists all twelve Ernst & Young certificates without additions", () => {
     expect(eyCerts.flatMap((group) => group.items)).toHaveLength(12);
+  });
+
+  it("preserves the supplied education percentages", () => {
+    expect(education.map((item) => item.result)).toEqual([null, "74%", "60%"]);
+  });
+
+  it("groups practical, marketing, digital and professional skills without proficiency scores", () => {
+    expect(skills.map((group) => group.key)).toEqual(["operations", "marketing", "analytics", "power"]);
+    expect(skills[0]?.items).toEqual(["Order Processing", "Logistics Coordination", "Financial Operations", "Process Coordination", "Record Management"]);
+    expect(skills[1]?.items).toEqual(["Digital Marketing", "Customer Engagement", "Consumer Behaviour", "Sales and Product Promotion"]);
+    expect(skills[2]?.items).toContain("Microsoft PowerPoint");
   });
 });

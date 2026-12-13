@@ -1,10 +1,11 @@
 import { useState } from "react";
-import { BarChart3, ChevronDown, Compass, Megaphone, Sparkles, Wrench } from "lucide-react";
+import { BarChart3, ChevronDown, Megaphone, Sparkles, Wrench } from "lucide-react";
+import { Button } from "@/components/ui/button";
 import { skills } from "@/content/portfolio";
 import { cn } from "@/lib/utils";
 import { Reveal, SectionTitle } from "./primitives";
 
-const icons = [Wrench, Sparkles, Compass, Megaphone];
+const icons = [Wrench, Megaphone, BarChart3, Sparkles];
 
 export function Skills() {
   const [open, setOpen] = useState<string[]>(skills.map((skill) => skill.key));
@@ -22,7 +23,7 @@ export function Skills() {
           <SectionTitle
             first="Skills &"
             accent="Expertise"
-            sub="Tools I use, strengths I bring and functional areas I am building towards."
+            sub="Practical experience, academic exposure and the tools I use to understand business."
           />
         </Reveal>
         <div className="grid items-start gap-5 md:grid-cols-2">
@@ -38,12 +39,13 @@ export function Skills() {
                     expanded ? "border-primary/35" : "border-border hover:border-primary/30",
                   )}
                 >
-                  <button
+                  <Button
+                    variant="ghost"
                     type="button"
                     aria-expanded={expanded}
                     aria-controls={panelId}
                     onClick={() => toggle(group.key)}
-                    className="flex w-full items-center gap-4 p-5 text-left sm:p-6"
+                    className="flex h-auto w-full items-center gap-4 whitespace-normal p-5 text-left sm:p-6"
                   >
                     <span
                       className={cn(
@@ -69,7 +71,7 @@ export function Skills() {
                         expanded && "rotate-180",
                       )}
                     />
-                  </button>
+                  </Button>
                   <div id={panelId} hidden={!expanded} className="px-5 pb-6 sm:px-6">
                     <div className="flex flex-wrap gap-2 border-t border-dashed border-border pt-5">
                       {group.items.map((item) => (
@@ -87,12 +89,6 @@ export function Skills() {
             );
           })}
         </div>
-        <Reveal delay={160}>
-          <p className="mx-auto mt-7 max-w-2xl text-center text-sm leading-relaxed text-muted-foreground">
-            Functional interests describe the direction of my learning and career development, not
-            additional professional certifications.
-          </p>
-        </Reveal>
       </div>
     </section>
   );

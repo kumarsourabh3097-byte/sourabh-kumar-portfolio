@@ -22,14 +22,6 @@ export function About() {
                 {p}
               </p>
             ))}
-            <div className="mt-5 flex flex-wrap gap-2 text-sm font-semibold">
-              <span className="rounded-full bg-primary px-3 py-1 text-primary-foreground">
-                Primary · Operations &amp; Supply Chain
-              </span>
-              <span className="rounded-full bg-secondary px-3 py-1 text-secondary-foreground">
-                Secondary · Marketing &amp; Consumer Behaviour
-              </span>
-            </div>
             <h3 className="mt-8 text-lg font-bold text-foreground">Core strengths</h3>
             <div className="mt-3 grid gap-3 sm:grid-cols-2">
               {strengths.map((s, i) => {
@@ -88,6 +80,7 @@ export function About() {
                     <p className="mt-2 text-lg font-extrabold text-foreground">{e.degree}</p>
                     <p className="font-semibold text-body">{e.school}</p>
                     <p className="text-sm text-muted-foreground">{e.place}</p>
+                    {e.result && <p className="mt-2 text-sm font-bold text-primary">{e.result}</p>}
                   </div>
                 </li>
               ))}

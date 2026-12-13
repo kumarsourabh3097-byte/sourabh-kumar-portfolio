@@ -2,9 +2,9 @@
 export const profile = {
   name: "Sourabh Kumar",
   headline: "MBA Candidate | Operations & Supply Chain Management",
-  secondary: "Marketing & Consumer Behaviour",
+  secondary: "Business understanding through operations, analytics and execution",
   intro:
-    "Building an understanding of business operations, process management and supply chain efficiency through professional experience and management education.",
+    "An MBA candidate at Lovely Professional University with a Commerce foundation and practical business operations experience. Exploring operational efficiency, business processes and how marketing and analytical insights contribute to business performance.",
   email: "kumarsourabh3097@gmail.com",
   phone: "+91-7091266522",
   phoneHref: "tel:+917091266522",
@@ -13,8 +13,8 @@ export const profile = {
 };
 
 export const bio = [
-  "I am an MBA candidate at Lovely Professional University with a Bachelor's degree in Commerce and professional experience in business operations. Having worked in order processing, financial operations, logistics coordination and day-to-day business activities, I have developed an interest in understanding how organisations manage processes, resources and operational efficiency.",
-  "I aspire to build my career in Operations and Supply Chain Management, strengthening my capabilities in process improvement, analytical problem-solving and business execution. I also maintain an interest in Marketing and understanding consumer behaviour as complementary aspects of business management.",
+  "I am an MBA candidate at Lovely Professional University with a Bachelor's degree in Commerce and practical experience in order processing, financial operations, record management and logistics coordination.",
+  "Through my MBA and academic projects, I am developing my understanding of operations, supply chain processes and business decision-making. I aim to contribute through analytical thinking, effective coordination and continuous learning.",
 ];
 
 export const strengths = [
@@ -39,10 +39,11 @@ export const education = [
   {
     degree: "Master of Business Administration",
     short: "MBA",
-    school: "Lovely Professional University",
+    school: "Lovely Professional University, Mittal School of Business",
     place: "Phagwara, Punjab",
     period: "2026 – Ongoing",
     current: true,
+    result: null,
   },
   {
     degree: "Bachelor of Commerce",
@@ -51,6 +52,7 @@ export const education = [
     place: "Ranchi, Jharkhand",
     period: "2016 – 2019",
     current: false,
+    result: "74%",
   },
   {
     degree: "Intermediate",
@@ -59,6 +61,7 @@ export const education = [
     place: "Jamshedpur, Jharkhand",
     period: "2014 – 2016",
     current: false,
+    result: "60%",
   },
 ];
 
@@ -78,7 +81,7 @@ export const experience = {
       key: "ops",
       title: "Operations & Process Management",
       points: [
-        "Managed end-to-end order processing, from order entry to tracking and coordination.",
+        "Supported end-to-end order processing, from order entry to tracking and coordination.",
         "Maintained order and transaction records.",
         "Monitored order status and delivery schedules, conducting regular follow-ups.",
       ],
@@ -96,9 +99,9 @@ export const experience = {
       key: "finance",
       title: "Accounts & Financial Operations",
       points: [
-        "Processed 15–25 daily financial transactions, including bills, payment vouchers, and outstanding records.",
+        "Managed approximately 15–25 daily financial transactions, including bills, payment vouchers and outstanding records.",
         "Maintained 100+ financial and operational records monthly.",
-        "Tracked receivables and outstanding payments and record reconciliation.",
+        "Handled outstanding payments and maintained reconciliation-related records.",
       ],
     },
   ],
@@ -144,8 +147,8 @@ export const eyCerts = [
     items: [
       "Agentic AI",
       "AI Literacy Essentials",
-      "AI Powered Cybersecurity",
-      "Responsible AI & Ethics",
+      "AI-Powered Cybersecurity",
+      "Responsible AI and Ethics",
     ],
   },
   {
@@ -160,8 +163,8 @@ export const eyCerts = [
   {
     group: "Business & Creativity",
     items: [
-      "Entrepreneurship & Innovation",
-      "Design Thinking & UX/UI Fundamentals",
+      "Entrepreneurship and Innovation",
+      "Design Thinking and UX/UI Fundamentals",
       "AI in Creativity",
       "Information & Media Literacy",
     ],
@@ -170,13 +173,25 @@ export const eyCerts = [
 
 export const skills = [
   {
-    key: "tools",
-    title: "Tools / Platforms",
-    note: "From my CV",
+    key: "operations",
+    title: "Operations and Business",
+    note: "Practical business experience",
+    items: ["Order Processing", "Logistics Coordination", "Financial Operations", "Process Coordination", "Record Management"],
+  },
+  {
+    key: "marketing",
+    title: "Marketing and Customer Understanding",
+    note: "Academic and project exposure",
+    items: ["Digital Marketing", "Customer Engagement", "Consumer Behaviour", "Sales and Product Promotion"],
+  },
+  {
+    key: "analytics",
+    title: "Analytics and Digital Tools",
+    note: "Tools from my CV",
     items: [
       "MS Excel",
       "Canva",
-      "MS PowerPoint",
+      "Microsoft PowerPoint",
       "Power BI",
       "AI Tools",
       "Google Sheets",
@@ -185,44 +200,19 @@ export const skills = [
   },
   {
     key: "power",
-    title: "Power Skills",
-    note: "From my CV",
+    title: "Professional Skills",
+    note: "Strengths I bring",
     items: [
       "Analytical Thinking",
       "Adaptability & Learning Agility",
       "Leadership & Team Management",
     ],
   },
-  {
-    key: "primary",
-    title: "Primary Interests",
-    note: "Areas I'm building towards",
-    items: [
-      "Operations Management",
-      "Supply Chain Management",
-      "Logistics Coordination",
-      "Process Management",
-      "Operational Efficiency",
-    ],
-  },
-  {
-    key: "secondary",
-    title: "Secondary Interests",
-    note: "Complementary areas",
-    items: ["Marketing", "Consumer Behaviour", "Customer Understanding"],
-  },
 ] as const;
 
 export const career = {
-  primaryRoles: [
-    "Operations Executive",
-    "Supply Chain Analyst",
-    "Operations Management Trainee",
-    "Logistics and Distribution roles",
-  ],
-  secondaryRoles: ["Marketing Executive", "Brand Management"],
+  contributions: ["Operational Efficiency", "Process Improvement", "Supply Chain Coordination", "Business Analysis", "Customer and Market Understanding", "Data-Supported Decision-Making"],
   industries: ["FMCG / Consumer Goods", "E-commerce", "Retail & Consumer Businesses"],
-  organisations: ["HUL", "ITC", "Amazon", "Flipkart"],
 };
 
 export const navItems = [

@@ -1,7 +1,7 @@
-# Finish Sourabh Kumar's portfolio
+# Enhance Sourabh Kumar's existing portfolio
 
-- [x] Build achievements, certifications, skills, career direction and contact sections
-- [x] Assemble the complete homepage with page metadata and working navigation
-- [x] Verify content, interactions, responsive layouts and reduced-motion behavior
-- [x] Run focused tests and commit the finished portfolio
-- [x] Verify the portfolio in a fresh browser and identify the user's loading issue as a stale preview tab
+- [ ] Refine professional positioning, compact About, education and skills while preserving the design
+- [ ] Add actual RUHZAN image, sales workflow and animated revenue
+- [ ] Add verified MRF group research story, five interactive charts and configurable paper link
+- [ ] Animate experience and achievement figures; remove target employers and rigid interest categories
+- [ ] Verify desktop/mobile, themes, navigation, downloads, exact data and reduced motion; commit changes
