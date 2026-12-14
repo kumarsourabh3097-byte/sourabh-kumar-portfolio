@@ -48,15 +48,40 @@ export function Experience() {
               {experience.highlights.map((h) => (
                 <div key={h.label} className="bg-card p-5 text-center">
                   <p className="text-3xl font-extrabold text-primary">
-                    {h.value.includes("–") ? <><AnimatedNumber value={Number(h.value.split("–")[0])} />–<AnimatedNumber value={Number(h.value.split("–")[1])} /></> : <AnimatedNumber value={100} suffix="+" />}
+                    {h.value.includes("–") ? (
+                      <>
+                        <AnimatedNumber value={Number(h.value.split("–")[0])} />–
+                        <AnimatedNumber value={Number(h.value.split("–")[1])} />
+                      </>
+                    ) : (
+                      <AnimatedNumber value={100} suffix="+" />
+                    )}
                   </p>
                   <p className="text-sm font-medium text-muted-foreground">{h.label}</p>
                 </div>
               ))}
             </div>
             <div className="p-6 sm:p-8">
-              <ol aria-label="Order processing workflow" className="mb-7 grid grid-cols-2 gap-3 border-b border-dashed border-border pb-6 sm:grid-cols-4">
-                {["Order entry", "Record updates", "Shipment coordination", "Delivery follow-up"].map((step, index) => <li key={step} className="flex items-center gap-2 text-sm font-semibold text-body"><span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-accent text-primary">{index + 1}</span>{step}</li>)}
+              <ol
+                aria-label="Order processing workflow"
+                className="mb-7 grid grid-cols-2 gap-3 border-b border-dashed border-border pb-6 sm:grid-cols-4"
+              >
+                {[
+                  "Order entry",
+                  "Record updates",
+                  "Shipment coordination",
+                  "Delivery follow-up",
+                ].map((step, index) => (
+                  <li
+                    key={step}
+                    className="flex items-center gap-2 text-sm font-semibold text-body"
+                  >
+                    <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-accent text-primary">
+                      {index + 1}
+                    </span>
+                    {step}
+                  </li>
+                ))}
               </ol>
               <div role="tablist" aria-label="Experience areas" className="flex flex-wrap gap-2">
                 {experience.groups.map((g) => {

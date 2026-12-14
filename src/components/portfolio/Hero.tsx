@@ -35,7 +35,9 @@ export function Hero() {
           <p className="mt-4 text-xl font-bold text-foreground sm:text-2xl">
             Building Business Understanding Through Operations, Analytics &amp; Execution.
           </p>
-          <p className="mt-3 font-semibold text-primary">MBA Candidate · Operations &amp; Supply Chain Management</p>
+          <p className="mt-3 font-semibold text-primary">
+            MBA Candidate · Operations &amp; Supply Chain Management
+          </p>
           <p className="mt-4 max-w-xl text-lg leading-relaxed text-body">{profile.intro}</p>
           <ul className="mt-6 flex flex-wrap gap-2">
             {profile.tags.map((t, i) => {

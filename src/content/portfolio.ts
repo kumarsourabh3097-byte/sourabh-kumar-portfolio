@@ -176,13 +176,24 @@ export const skills = [
     key: "operations",
     title: "Operations and Business",
     note: "Practical business experience",
-    items: ["Order Processing", "Logistics Coordination", "Financial Operations", "Process Coordination", "Record Management"],
+    items: [
+      "Order Processing",
+      "Logistics Coordination",
+      "Financial Operations",
+      "Process Coordination",
+      "Record Management",
+    ],
   },
   {
     key: "marketing",
     title: "Marketing and Customer Understanding",
     note: "Academic and project exposure",
-    items: ["Digital Marketing", "Customer Engagement", "Consumer Behaviour", "Sales and Product Promotion"],
+    items: [
+      "Digital Marketing",
+      "Customer Engagement",
+      "Consumer Behaviour",
+      "Sales and Product Promotion",
+    ],
   },
   {
     key: "analytics",
@@ -211,7 +222,14 @@ export const skills = [
 ] as const;
 
 export const career = {
-  contributions: ["Operational Efficiency", "Process Improvement", "Supply Chain Coordination", "Business Analysis", "Customer and Market Understanding", "Data-Supported Decision-Making"],
+  contributions: [
+    "Operational Efficiency",
+    "Process Improvement",
+    "Supply Chain Coordination",
+    "Business Analysis",
+    "Customer and Market Understanding",
+    "Data-Supported Decision-Making",
+  ],
   industries: ["FMCG / Consumer Goods", "E-commerce", "Retail & Consumer Businesses"],
 };
 

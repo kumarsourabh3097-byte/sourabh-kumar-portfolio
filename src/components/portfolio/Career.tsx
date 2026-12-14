@@ -1,11 +1,4 @@
-import {
-  Boxes,
-  Building2,
-  Megaphone,
-  PackageSearch,
-  ShoppingCart,
-  Store,
-} from "lucide-react";
+import { Boxes, Building2, Megaphone, PackageSearch, ShoppingCart, Store } from "lucide-react";
 import { career } from "@/content/portfolio";
 import { Card, Chip, Reveal, SectionTitle } from "./primitives";
 
@@ -52,7 +45,9 @@ export function Career() {
                 <span className="grid h-14 w-14 place-items-center rounded-2xl bg-primary text-primary-foreground shadow-lift">
                   <Boxes className="h-7 w-7" />
                 </span>
-                <p className="mt-5 text-xs font-extrabold uppercase tracking-[0.18em] text-primary">Professional focus</p>
+                <p className="mt-5 text-xs font-extrabold uppercase tracking-[0.18em] text-primary">
+                  Professional focus
+                </p>
                 <h3 className="mt-2 text-3xl font-extrabold leading-tight text-foreground">
                   Operations &amp;
                   <br />
@@ -89,7 +84,8 @@ export function Career() {
                 Understanding the whole business
               </h3>
               <p className="mt-3 text-body">
-                My Commerce background, business operations experience and MBA projects connect process coordination with financial analysis and customer understanding.
+                My Commerce background, business operations experience and MBA projects connect
+                process coordination with financial analysis and customer understanding.
               </p>
               <div className="mt-6 flex flex-wrap gap-2">
                 {["Marketing", "Consumer Behaviour", "Business Analytics"].map((role) => (

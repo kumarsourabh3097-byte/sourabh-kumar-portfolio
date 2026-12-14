@@ -49,9 +49,25 @@ describe("Sourabh Kumar portfolio content", () => {
   });
 
   it("groups practical, marketing, digital and professional skills without proficiency scores", () => {
-    expect(skills.map((group) => group.key)).toEqual(["operations", "marketing", "analytics", "power"]);
-    expect(skills[0]?.items).toEqual(["Order Processing", "Logistics Coordination", "Financial Operations", "Process Coordination", "Record Management"]);
-    expect(skills[1]?.items).toEqual(["Digital Marketing", "Customer Engagement", "Consumer Behaviour", "Sales and Product Promotion"]);
+    expect(skills.map((group) => group.key)).toEqual([
+      "operations",
+      "marketing",
+      "analytics",
+      "power",
+    ]);
+    expect(skills[0]?.items).toEqual([
+      "Order Processing",
+      "Logistics Coordination",
+      "Financial Operations",
+      "Process Coordination",
+      "Record Management",
+    ]);
+    expect(skills[1]?.items).toEqual([
+      "Digital Marketing",
+      "Customer Engagement",
+      "Consumer Behaviour",
+      "Sales and Product Promotion",
+    ]);
     expect(skills[2]?.items).toContain("Microsoft PowerPoint");
   });
 });

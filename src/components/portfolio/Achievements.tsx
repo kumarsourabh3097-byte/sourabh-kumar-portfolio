@@ -42,10 +42,22 @@ export function Achievements() {
                     className="group flex gap-4 rounded-2xl border border-border bg-secondary p-5 transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-card"
                   >
                     <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-card text-lg font-extrabold text-primary shadow-card transition-transform group-hover:rotate-6">
-                      <AnimatedNumber value={Number.parseInt(award.place)} suffix={award.place.replace(/\d/g, "")} />
+                      <AnimatedNumber
+                        value={Number.parseInt(award.place)}
+                        suffix={award.place.replace(/\d/g, "")}
+                      />
                     </span>
                     <div>
-                      <p className="font-bold leading-snug text-foreground">{award.year === "2019" ? <>Position among <AnimatedNumber value={2000} suffix="+" /> students during undergraduate studies</> : award.text}</p>
+                      <p className="font-bold leading-snug text-foreground">
+                        {award.year === "2019" ? (
+                          <>
+                            Position among <AnimatedNumber value={2000} suffix="+" /> students
+                            during undergraduate studies
+                          </>
+                        ) : (
+                          award.text
+                        )}
+                      </p>
                       <p className="mt-2 text-sm font-semibold text-muted-foreground">
                         {award.org} <span className="text-primary">·</span> {award.year}
                       </p>
