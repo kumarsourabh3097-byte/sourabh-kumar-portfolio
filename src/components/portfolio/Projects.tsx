@@ -111,17 +111,13 @@ export function Projects() {
                   Mittal School of Business, Lovely Professional University · Submitted{" "}
                   {research.submitted}
                 </p>
-                <p className="mt-3 text-sm leading-relaxed text-body">
-                  <span className="font-bold text-foreground">Co-authors:</span>{" "}
-                  {research.authors.join(" · ")}
-                </p>
                 <div className="mt-6 grid gap-5 md:grid-cols-2">
                   <div>
                     <h4 className="font-bold text-foreground">Research overview</h4>
                     <p className="mt-2 text-sm leading-relaxed text-body">
                       A five-year comparison of MRF’s financing sources, borrowing structure and
-                      financial performance with Apollo Tyres, CEAT and JK Tyre. I contributed as a
-                      co-author of this group assignment.
+                      financial performance with Apollo Tyres, CEAT and JK Tyre. I contributed to
+                      this group assignment.
                     </p>
                   </div>
                   <div>

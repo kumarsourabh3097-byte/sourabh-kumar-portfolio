@@ -15,13 +15,8 @@ describe("Supplied portfolio project figures", () => {
     expect(research).not.toHaveProperty("conversionRate");
   });
 
-  it("credits all four group co-authors without inventing a publication address", () => {
-    expect(research.authors).toEqual([
-      "Soham Mahata",
-      "Puspendu Ghosh",
-      "Sourabh Kumar",
-      "Shivansh Dwivedi",
-    ]);
+  it("keeps submission details without listing co-authors or a publication address", () => {
+    expect(research).not.toHaveProperty("authors");
     expect(research.submitted).toBe("22 September 2026");
     expect(research.publicationUrl).toBeNull();
   });

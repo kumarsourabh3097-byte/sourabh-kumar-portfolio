@@ -44,8 +44,8 @@ describe("Sourabh Kumar portfolio content", () => {
     expect(eyCerts.flatMap((group) => group.items)).toHaveLength(12);
   });
 
-  it("preserves the supplied education percentages", () => {
-    expect(education.map((item) => item.result)).toEqual([null, "74%", "60%"]);
+  it("keeps academic journey entries free of percentage results", () => {
+    expect(education.every((item) => !("result" in item))).toBe(true);
   });
 
   it("groups practical, marketing, digital and professional skills without proficiency scores", () => {

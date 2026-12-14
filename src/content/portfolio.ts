@@ -43,7 +43,6 @@ export const education = [
     place: "Phagwara, Punjab",
     period: "2026 – Ongoing",
     current: true,
-    result: null,
   },
   {
     degree: "Bachelor of Commerce",
@@ -52,7 +51,6 @@ export const education = [
     place: "Ranchi, Jharkhand",
     period: "2016 – 2019",
     current: false,
-    result: "74%",
   },
   {
     degree: "Intermediate",
@@ -61,7 +59,6 @@ export const education = [
     place: "Jamshedpur, Jharkhand",
     period: "2014 – 2016",
     current: false,
-    result: "60%",
   },
 ];
 

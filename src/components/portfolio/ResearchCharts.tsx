@@ -436,10 +436,6 @@ export function ResearchCharts() {
                   : "DuPont links net profit margin × asset turnover × equity multiplier to return on equity. Reported ROE is preserved, not recomputed from rounded factors."}
         </p>
         <DataTable view={view} />
-        <p className="mt-4 text-xs leading-relaxed text-muted-foreground">
-          Source: group research paper, detailed Tables 2–6. Figures are reproduced as reported;
-          some chart summaries in the paper differ from its detailed tables.
-        </p>
       </div>
     </div>
   );

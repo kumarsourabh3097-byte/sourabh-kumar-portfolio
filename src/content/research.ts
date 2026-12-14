@@ -3,7 +3,6 @@
 export const research = {
   title:
     "Sources of Finance and Capital Structure Strategy of MRF Limited: A Five-Year Comparative Study with Apollo Tyres, CEAT and JK Tyre.",
-  authors: ["Soham Mahata", "Puspendu Ghosh", "Sourabh Kumar", "Shivansh Dwivedi"],
   submitted: "22 September 2026",
   period: "FY2022–FY2026",
   // Replace with the final publication/document URL when supplied; null uses the uploaded paper.

@@ -80,7 +80,6 @@ export function About() {
                     <p className="mt-2 text-lg font-extrabold text-foreground">{e.degree}</p>
                     <p className="font-semibold text-body">{e.school}</p>
                     <p className="text-sm text-muted-foreground">{e.place}</p>
-                    {e.result && <p className="mt-2 text-sm font-bold text-primary">{e.result}</p>}
                   </div>
                 </li>
               ))}
