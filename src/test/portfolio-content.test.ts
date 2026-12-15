@@ -44,6 +44,10 @@ describe("Sourabh Kumar portfolio content", () => {
     expect(eyCerts.flatMap((group) => group.items)).toHaveLength(12);
   });
 
+  it("points every LinkedIn link at the one exact profile address", () => {
+    expect(profile.linkedin).toBe("https://www.linkedin.com/in/sourabh-kumar-58a473418");
+  });
+
   it("keeps academic journey entries free of percentage results", () => {
     expect(education.every((item) => !("result" in item))).toBe(true);
   });
